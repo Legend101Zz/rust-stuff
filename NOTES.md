@@ -10,3 +10,8 @@
 ### 2026-04-14
 - Rewrite the lint rule so the two paths can no longer disagree.
 - Pin the file watcher so the retry stops at the first success.
+
+### 2026-04-15
+- Refactor the date formatting so the retry stops at the first success.
+- Harden the error message so the slow path is only taken when it is needed.
+- Document the log line so the same input no longer produces two different results.
