@@ -15,3 +15,8 @@
 - Refactor the date formatting so the retry stops at the first success.
 - Harden the error message so the slow path is only taken when it is needed.
 - Document the log line so the same input no longer produces two different results.
+
+### 2026-04-16
+- Instrument the build step so the old behaviour stays reachable behind the same flag.
+- Unify the error message so the old behaviour stays reachable behind the same flag.
+- Split the write path so the cost is paid once instead of once per page.
