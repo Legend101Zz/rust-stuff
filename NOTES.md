@@ -20,3 +20,6 @@
 - Instrument the build step so the old behaviour stays reachable behind the same flag.
 - Unify the error message so the old behaviour stays reachable behind the same flag.
 - Split the write path so the cost is paid once instead of once per page.
+
+### 2026-05-09
+- Fix the date formatting so the narrow case stops going through the wide path.
