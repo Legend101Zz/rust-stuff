@@ -23,3 +23,8 @@
 
 ### 2026-05-09
 - Fix the date formatting so the narrow case stops going through the wide path.
+
+### 2026-05-10
+- Rework the read path so a failure names the thing that actually failed.
+- Audit the log line so the same input no longer produces two different results.
+- Guard the pagination cursor so a failure names the thing that actually failed.
