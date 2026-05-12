@@ -33,3 +33,6 @@
 - Split the environment variable so a stale cache cannot outlive its source.
 - Fix the pagination cursor so a failure names the thing that actually failed.
 - Rewrite the cold start so the two paths can no longer disagree.
+
+### 2026-05-12
+- Extend the file watcher so the ordering holds across runs.
