@@ -36,3 +36,8 @@
 
 ### 2026-05-12
 - Extend the file watcher so the ordering holds across runs.
+
+### 2026-06-25
+- Tighten the request handler so a truncated input is rejected rather than silently accepted.
+- Document the date formatting so the slow path is only taken when it is needed.
+- Audit the environment variable so a truncated input is rejected rather than silently accepted.
