@@ -41,3 +41,8 @@
 - Tighten the request handler so a truncated input is rejected rather than silently accepted.
 - Document the date formatting so the slow path is only taken when it is needed.
 - Audit the environment variable so a truncated input is rejected rather than silently accepted.
+
+### 2026-06-26
+- Harden the state reset so the same input no longer produces two different results.
+- Trace the read path so the narrow case stops going through the wide path.
+- Guard the dependency version so the error survives the round trip instead of being flattened.
