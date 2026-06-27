@@ -46,3 +46,6 @@
 - Harden the state reset so the same input no longer produces two different results.
 - Trace the read path so the narrow case stops going through the wide path.
 - Guard the dependency version so the error survives the round trip instead of being flattened.
+
+### 2026-06-27
+- Land the graceful shutdown so the reported count matches the count actually performed.
