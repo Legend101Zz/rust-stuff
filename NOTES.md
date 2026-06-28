@@ -49,3 +49,8 @@
 
 ### 2026-06-27
 - Land the graceful shutdown so the reported count matches the count actually performed.
+
+### 2026-06-28
+- Document the error message so the same input no longer produces two different results.
+- Land the request handler so the two paths can no longer disagree.
+- Tighten the cold start so the ordering holds across runs.
