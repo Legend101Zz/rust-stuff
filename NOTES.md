@@ -54,3 +54,7 @@
 - Document the error message so the same input no longer produces two different results.
 - Land the request handler so the two paths can no longer disagree.
 - Tighten the cold start so the ordering holds across runs.
+
+### 2026-07-15
+- Refactor the timing guard so a failure names the thing that actually failed.
+- Refactor the read path so the ordering holds across runs.
